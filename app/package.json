@@ -69,7 +69,7 @@
     "form-data": "^4.0.6",
     "tmp": "^0.2.6",
     "@tootallnate/once": "^2.0.1",
-    "glob": "^14.0.2",
+    "glob": "^14.0.6",
     "minimatch": "^11.0.8",
     "cross-spawn": "^7.1.1"
   }
