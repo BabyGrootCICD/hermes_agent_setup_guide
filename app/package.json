@@ -59,7 +59,7 @@
     ]
   },
   "overrides": {
-    "tar": "^8.1.6",
+    "tar": "^8.2.1",
     "@xmldom/xmldom": "^0.9.12",
     "brace-expansion": "^2.1.7",
     "ip-address": "^10.7.4",
