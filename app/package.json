@@ -63,7 +63,7 @@
     "@xmldom/xmldom": "^0.9.12",
     "brace-expansion": "^2.1.7",
     "ip-address": "^10.7.4",
-    "js-yaml": "^4.3.2",
+    "js-yaml": "^4.3.3",
     "app-builder-lib": "^26.15.0",
     "builder-util-runtime": "^9.7.0",
     "form-data": "^4.0.6",
